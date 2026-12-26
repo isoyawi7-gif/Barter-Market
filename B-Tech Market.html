@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B-Tech Market | Ecommerce Market Place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css">
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div style="display:flex;align-items:center;gap:10px">
+    <img src="Images/logo 1.jpg" alt="B-Tech Market logo" width="80" height="45">
+    <h2 class="logo">Be Marketing-E Commerce</h2>
+  </div>
+  <nav>
+    <ul id="MenuItems">
+      <li><a href="./B-Tech Market.html">Home</a></li>
+      <li><a href="./About.html">About</a></li>
+      <li><a href="./Services.html">Services</a></li>
+      <li><a href="./Contact.html">Contacts</a></li>
+      <li><button type="button" id="loginBtn">Login</button></li>
+    </ul>
+  </nav>
+  <img src="Images/blue cart.png" alt="Cart" width="35" height="35" style="margin-left:auto">
+  <button type="button" class="menu-btn" aria-expanded="false" aria-label="Toggle menu">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+</header>
+
+<div class="wrapper">
+  <div class="modal-box">
+    <button type="button" class="icon-close" aria-label="Close">&times;</button>
+    <div class="form-box login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="input-box"><span class="icon"><ion-icon name="mail"></ion-icon></span>
+          <input type="email" id="loginEmail" placeholder=" " required><label for="loginEmail">Email</label></div>
+        <div class="input-box"><span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+          <input type="password" id="loginPassword" placeholder=" " required><label for="loginPassword">Password</label></div>
+        <div class="remember-forgot"><label><input type="checkbox"> Remember me</label><a href="#">Forgot password?</a></div>
+        <button type="submit" class="btn">Login</button>
+        <p class="switch">Don't have an account? <a href="#" class="register-link">Register</a></p>
+      </form>
+    </div>
+    <div class="form-box register">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <div class="input-box"><span class="icon"><ion-icon name="person"></ion-icon></span>
+          <input type="text" id="regName" placeholder=" " required><label for="regName">Username</label></div>
+        <div class="input-box"><span class="icon"><ion-icon name="mail"></ion-icon></span>
+          <input type="email" id="regEmail" placeholder=" " required><label for="regEmail">Email</label></div>
+        <div class="input-box"><span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+          <input type="password" id="regPassword" placeholder=" " required><label for="regPassword">Password</label></div>
+        <button type="submit" class="btn">Register</button>
+        <p class="switch">Already have an account? <a href="#" class="login-link">Login</a></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="small-container">
+    <div class="row">
+      <div class="col-2">
+        <h1>Give Your Product a New Selling Way</h1>
+        <p>The best place to showcase your products and items online in a user-friendly way. Choose the B-Tech online store.</p>
+        <a href="#products" class="btn">Explore Now &#8594;</a>
+      </div>
+      <div class="col-2"><img src="Images/Pig's task.jpeg" alt="Pig tusk"></div>
+    </div>
+  </div>
+
+  <div class="categories">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-3"><img src="Images/Category 1.jpg" alt="Category 1"></div>
+        <div class="col-3"><img src="Images/Category 2.jpg" alt="Category 2"></div>
+        <div class="col-3"><img src="Images/Category 3.jpg" alt="Category 3"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="small-container" id="products">
+    <h2 class="title">Featured Products</h2>
+    <div class="row">
+      <div class="col-4">
+        <img src="Images/Product 1.jpg" alt="Traditional PNG Taro">
+        <h4>Traditional PNG Taro</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK20.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 1 a.jpg" alt="Traditional PNG Taro">
+        <h4>Traditional PNG Taro</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK20.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 1 b.jpg" alt="Traditional PNG Taro">
+        <h4>Traditional PNG Taro</h4>
+        <div class="rating" aria-label="4.5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p>PGK20.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 1 c.jpg" alt="Traditional PNG Taro">
+        <h4>Traditional PNG Taro</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK20.00</p>
+      </div>
+    </div>
+    <h2 class="title">Latest Products</h2>
+    <div class="row">
+      <div class="col-4">
+        <img src="Images/Product 2.jpg" alt="Traditional PNG Betelnut">
+        <h4>Traditional PNG Betelnut</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK150.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 3.jpg" alt="Traditional PNG Pitpit">
+        <h4>Traditional PNG Pitpit</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK10.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 4.jpg" alt="Traditional PNG Sukundumi Carving">
+        <h4>Traditional PNG Sukundumi Carving</h4>
+        <div class="rating" aria-label="4.5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p>PGK250.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 5.jpg" alt="Traditional PNG Green Meri Blouse">
+        <h4>Traditional PNG Green Meri Blouse</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK20.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 6.jpg" alt="Traditional PNG Stitched Neck and Arm Meri Blouse">
+        <h4>Traditional PNG Stitched Neck and Arm Meri Blouse</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK20.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 7.jpg" alt="Traditional PNG Flag Meri Blouse">
+        <h4>Traditional PNG Flag Meri Blouse</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK100.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 8.jpg" alt="Traditional PNG Dry Bean Cocoa">
+        <h4>Traditional PNG Dry Bean Cocoa</h4>
+        <div class="rating" aria-label="4.5 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p>PGK1000.00</p>
+      </div>
+      <div class="col-4">
+        <img src="Images/Product 9.jpg" alt="Traditional PNG Dried Coffee">
+        <h4>Traditional PNG Dried Coffee</h4>
+        <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+        <p>PGK500.00</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="offer">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-2"><img src="Images/Offer Product.jpg" alt="PNG gold jewellery" class="offer-img"></div>
+        <div class="col-2">
+          <p>Exclusively available at B-Tech Market</p>
+          <h1>Smart Pure PNG Gold Jewellery Products</h1>
+          <small>This highly valuable product is offered at 39% off the global jewellery market.</small><br>
+          <a href="./Contact.html" class="btn">Buy Now &#8594;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="testmonial">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-3">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>As the founder and builder of this site, it has been a pleasure shopping on B-Tech Market. Local PNG goods are at your fingertips. Please try it yourself!</p>
+          <div class="rating" aria-label="4 out of 5"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i></div>
+          <img src="Images/User 1.jpg" alt="Iso Yawi">
+          <h3>Iso Yawi</h3>
+        </div>
+        <div class="col-3">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Your review could appear here. Tell us what you bought and how it went.</p>
+          <h3>Customer name</h3>
+        </div>
+        <div class="col-3">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Your review could appear here. Tell us what you bought and how it went.</p>
+          <h3>Customer name</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="brands">
+    <div class="small-container">
+      <div class="row">
+        <div class="col-5"><img src="Images/Logo 1.jpeg" alt="Partner 1"></div>
+        <div class="col-5"><img src="Images/Logo 2.jpg" alt="Partner 2"></div>
+        <div class="col-5"><img src="Images/Logo 3.jpg" alt="Partner 3"></div>
+        <div class="col-5"><img src="Images/Logo 4.jpg" alt="Partner 4"></div>
+        <div class="col-5"><img src="Images/Logo 5.jpg" alt="Partner 5"></div>
+        <div class="col-5"><img src="Images/Logo 6.jpg" alt="Partner 6"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col-1">
+        <h3>Download our App</h3>
+        <p>Download our app for Android and iOS phones.</p>
+        <div class="app-logo">
+          <img src="Images/App_Google Play Store 1.jpg" alt="Google Play">
+          <img src="Images/App_Apple Store 1.jpg" alt="App Store">
+        </div>
+      </div>
+      <div class="footer-col-2">
+        <img src="Images/Logo.jpg" alt="B-Tech Market">
+        <p>Our purpose is to make your products visible to a greater community online.</p>
+      </div>
+      <div class="footer-col-3"><h3>Useful Links</h3>
+        <ul><li>Coupons</li><li>Blog Post</li><li>Return Policy</li><li>Join Affiliate</li></ul></div>
+      <div class="footer-col-4"><h3>Follow Us</h3>
+        <ul><li>Facebook</li><li>Twitter</li><li>Instagram</li><li>YouTube</li></ul></div>
+    </div>
+    <hr>
+    <p class="copyright">Copyright © 2024- B-Tech Online Market</p>
+  </div>
+</footer>
+
+<script src="Javascript/script.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

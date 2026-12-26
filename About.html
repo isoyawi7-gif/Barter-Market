@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | B-Tech Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.1/css/all.min.css">
+  <link rel="stylesheet" href="Css/style.css">
+</head>
+<body style="background-color:#52de1b">
+
+<header class="header">
+  <div style="display:flex;align-items:center;gap:10px">
+    <img src="Images/logo 1.jpg" alt="B-Tech Market logo" width="80" height="45">
+    <h2 class="logo">Be Marketing-E Commerce</h2>
+  </div>
+  <nav>
+    <ul id="MenuItems">
+      <li><a href="./B-Tech Market.html">Home</a></li>
+      <li><a href="./About.html">About</a></li>
+      <li><a href="./Services.html">Services</a></li>
+      <li><a href="./Contact.html">Contacts</a></li>
+      <li><button type="button" id="loginBtn">Login</button></li>
+    </ul>
+  </nav>
+  <img src="Images/blue cart.png" alt="Cart" width="35" height="35" style="margin-left:auto">
+  <button type="button" class="menu-btn" aria-expanded="false" aria-label="Toggle menu">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+</header>
+
+<div class="wrapper">
+  <div class="modal-box">
+    <button type="button" class="icon-close" aria-label="Close">&times;</button>
+    <div class="form-box login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="input-box"><span class="icon"><ion-icon name="mail"></ion-icon></span>
+          <input type="email" id="loginEmail" placeholder=" " required><label for="loginEmail">Email</label></div>
+        <div class="input-box"><span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+          <input type="password" id="loginPassword" placeholder=" " required><label for="loginPassword">Password</label></div>
+        <div class="remember-forgot"><label><input type="checkbox"> Remember me</label><a href="#">Forgot password?</a></div>
+        <button type="submit" class="btn">Login</button>
+        <p class="switch">Don't have an account? <a href="#" class="register-link">Register</a></p>
+      </form>
+    </div>
+    <div class="form-box register">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <div class="input-box"><span class="icon"><ion-icon name="person"></ion-icon></span>
+          <input type="text" id="regName" placeholder=" " required><label for="regName">Username</label></div>
+        <div class="input-box"><span class="icon"><ion-icon name="mail"></ion-icon></span>
+          <input type="email" id="regEmail" placeholder=" " required><label for="regEmail">Email</label></div>
+        <div class="input-box"><span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+          <input type="password" id="regPassword" placeholder=" " required><label for="regPassword">Password</label></div>
+        <button type="submit" class="btn">Register</button>
+        <p class="switch">Already have an account? <a href="#" class="login-link">Login</a></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<main class="small-container" style="max-width:850px;margin:30px auto">
+  <article style="background:#fff;border-radius:20px;padding:30px;line-height:1.7">
+    <h1>About B-Tech</h1>
+    <p>Welcome to B-Tech Market, your go-to destination for an incredible variety of products from Papua New Guinea and the broader Pacific region. Our platform is dedicated to showcasing and selling a diverse range of items, supporting local sellers and connecting them with buyers from around the world.</p>
+    <h2>Our Mission</h2>
+    <p>At B-Tech Market, our mission is to empower local communities by providing a versatile online marketplace that promotes sustainable and fair trade practices. We aim to give every seller a platform to reach a broader audience, while ensuring that buyers receive high-quality, unique products. Every transaction helps to support local economies and fosters growth and development in the region.</p>
+    <h2>Our Vision</h2>
+    <p>We envision a vibrant and inclusive marketplace where the rich cultural heritage and entrepreneurial spirit of Papua New Guinea and the Pacific region are celebrated. By connecting local sellers with global consumers, we hope to create a thriving community that values authenticity, quality and sustainability.</p>
+    <h2>What We Offer</h2>
+    <p><strong>Diverse product range:</strong> From handcrafted goods and traditional crafts to contemporary products and everyday essentials, B-Tech Market offers a wide variety of items to meet your needs.</p>
+    <p><strong>Quality assurance:</strong> We are committed to ensuring that every product sold on our platform meets high standards of quality and authenticity.</p>
+    <p><strong>Sustainable practices:</strong> We prioritize sustainability and ethical sourcing, so that our operations benefit both the environment and the communities we serve.</p>
+    <h2>Why Choose B-Tech Market?</h2>
+    <p><strong>Support local sellers:</strong> By shopping with us, you directly support local entrepreneurs, helping them grow their businesses and improve their livelihoods.</p>
+    <p><strong>Unique selection:</strong> Discover a curated collection of products that you won’t find anywhere else, each telling a story of its origin and creator.</p>
+    <p><strong>Convenience and trust:</strong> Enjoy a seamless shopping experience with reliable customer service and secure transactions.</p>
+    <p>Join us in celebrating the diversity and creativity of Papua New Guinea and the Pacific region.</p>
+    <p>Thank you for choosing B-Tech Market – where tradition meets innovation, and local sellers connect with the global community.</p>
+  </article>
+</main>
+
+<style>article h2{margin:25px 0 8px;color:#162938} article p{margin-bottom:10px}</style>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col-1">
+        <h3>Download our App</h3>
+        <p>Download our app for Android and iOS phones.</p>
+        <div class="app-logo">
+          <img src="Images/App_Google Play Store 1.jpg" alt="Google Play">
+          <img src="Images/App_Apple Store 1.jpg" alt="App Store">
+        </div>
+      </div>
+      <div class="footer-col-2">
+        <img src="Images/Logo.jpg" alt="B-Tech Market">
+        <p>Our purpose is to make your products visible to a greater community online.</p>
+      </div>
+      <div class="footer-col-3"><h3>Useful Links</h3>
+        <ul><li>Coupons</li><li>Blog Post</li><li>Return Policy</li><li>Join Affiliate</li></ul></div>
+      <div class="footer-col-4"><h3>Follow Us</h3>
+        <ul><li>Facebook</li><li>Twitter</li><li>Instagram</li><li>YouTube</li></ul></div>
+    </div>
+    <hr>
+    <p class="copyright">Copyright © 2024- B-Tech Online Market</p>
+  </div>
+</footer>
+
+<script src="Javascript/script.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
